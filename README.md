@@ -29,7 +29,7 @@ No auto-commits. No breaking your code. No trusting an AI blindly.
 
 ### 1. Clone the repository
 
-git clone https://github.com/nikunjkumar05/codewarden.git
+git clone https://github.com/Nitish08-08/codewarden.git
 cd codewarden
 
 ### 2. Set up the backend
